@@ -157,22 +157,13 @@
 		008C28552B33313A00F81755 /* Data */ = {
 			isa = PBXGroup;
 			children = (
-				008C28562B33314300F81755 /* Domain */,
-			);
-			path = Data;
-			sourceTree = "<group>";
-		};
-		008C28562B33314300F81755 /* Domain */ = {
-			isa = PBXGroup;
-			children = (
-				008C28672B3337AC00F81755 /* Data */,
 				008C28592B33318400F81755 /* Network */,
 				008C28572B33315300F81755 /* DomainWrapper.swift */,
 				008C286B2B3337E300F81755 /* API.swift */,
 				008C287D2B334CE800F81755 /* RemoteDataSource.swift */,
 				008C287F2B334D0700F81755 /* Repository.swift */,
 			);
-			path = Domain;
+			path = Data;
 			sourceTree = "<group>";
 		};
 		008C28592B33318400F81755 /* Network */ = {
@@ -185,14 +176,6 @@
 				008C28652B3336BA00F81755 /* NetworkManager.swift */,
 			);
 			path = Network;
-			sourceTree = "<group>";
-		};
-		008C28672B3337AC00F81755 /* Data */ = {
-			isa = PBXGroup;
-			children = (
-				008C28682B3337B800F81755 /* Token.swift */,
-			);
-			path = Data;
 			sourceTree = "<group>";
 		};
 		008C286D2B333AAF00F81755 /* DependencyInjector */ = {
@@ -226,6 +209,7 @@
 		008C287A2B3341BD00F81755 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				008C28682B3337B800F81755 /* Token.swift */,
 				008C287B2B33420D00F81755 /* Variables.swift */,
 			);
 			path = Data;
