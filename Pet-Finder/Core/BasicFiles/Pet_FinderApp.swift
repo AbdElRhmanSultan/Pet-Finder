@@ -16,7 +16,7 @@ struct Pet_FinderApp: App {
     
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            PetsView()
         }
     }
 }

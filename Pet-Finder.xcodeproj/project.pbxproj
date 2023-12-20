@@ -37,6 +37,20 @@
 		008C28922B33533400F81755 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28912B33533400F81755 /* LoadingView.swift */; };
 		008C28942B335B0900F81755 /* EmptyAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28932B335B0900F81755 /* EmptyAction.swift */; };
 		008C28DE2B336CC700F81755 /* PetDependencyInjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */; };
+		008C28E22B33705E00F81755 /* PetCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E12B33705E00F81755 /* PetCellView.swift */; };
+		008C28E42B3374F600F81755 /* PetsType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E32B3374F600F81755 /* PetsType.swift */; };
+		008C28E62B33755300F81755 /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E52B33755300F81755 /* Pet.swift */; };
+		008C28E82B33772900F81755 /* Gender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E72B33772900F81755 /* Gender.swift */; };
+		008C28EA2B33783C00F81755 /* Size.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E92B33783C00F81755 /* Size.swift */; };
+		008C28EC2B337BAC00F81755 /* MyAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28EB2B337BAC00F81755 /* MyAsyncImage.swift */; };
+		008C28EE2B3385E800F81755 /* ListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28ED2B3385E800F81755 /* ListView.swift */; };
+		008C28F22B33880C00F81755 /* PetsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F12B33880C00F81755 /* PetsListView.swift */; };
+		008C28F42B338B3D00F81755 /* PetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F32B338B3D00F81755 /* PetsView.swift */; };
+		008C28F62B338B5900F81755 /* PetsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F52B338B5900F81755 /* PetsViewModel.swift */; };
+		008C28F82B338F2D00F81755 /* TabSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F72B338F2D00F81755 /* TabSegmentedControl.swift */; };
+		008C28FB2B3390F100F81755 /* View+OptionalAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */; };
+		008C28FD2B33945D00F81755 /* PitsFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28FC2B33945D00F81755 /* PitsFilter.swift */; };
+		008C29012B339EA500F81755 /* View+NavigationTitleBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -70,6 +84,20 @@
 		008C28912B33533400F81755 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
 		008C28932B335B0900F81755 /* EmptyAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyAction.swift; sourceTree = "<group>"; };
 		008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDependencyInjection.swift; sourceTree = "<group>"; };
+		008C28E12B33705E00F81755 /* PetCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetCellView.swift; sourceTree = "<group>"; };
+		008C28E32B3374F600F81755 /* PetsType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsType.swift; sourceTree = "<group>"; };
+		008C28E52B33755300F81755 /* Pet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+		008C28E72B33772900F81755 /* Gender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gender.swift; sourceTree = "<group>"; };
+		008C28E92B33783C00F81755 /* Size.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Size.swift; sourceTree = "<group>"; };
+		008C28EB2B337BAC00F81755 /* MyAsyncImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAsyncImage.swift; sourceTree = "<group>"; };
+		008C28ED2B3385E800F81755 /* ListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListView.swift; sourceTree = "<group>"; };
+		008C28F12B33880C00F81755 /* PetsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsListView.swift; sourceTree = "<group>"; };
+		008C28F32B338B3D00F81755 /* PetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsView.swift; sourceTree = "<group>"; };
+		008C28F52B338B5900F81755 /* PetsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsViewModel.swift; sourceTree = "<group>"; };
+		008C28F72B338F2D00F81755 /* TabSegmentedControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabSegmentedControl.swift; sourceTree = "<group>"; };
+		008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+OptionalAnimation.swift"; sourceTree = "<group>"; };
+		008C28FC2B33945D00F81755 /* PitsFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitsFilter.swift; sourceTree = "<group>"; };
+		008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+NavigationTitleBackground.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -221,6 +249,7 @@
 		008C28812B334D3600F81755 /* Presentation */ = {
 			isa = PBXGroup;
 			children = (
+				008C28F92B338F3300F81755 /* Controls */,
 				008C288E2B3352F200F81755 /* Common */,
 				008C28822B334D4B00F81755 /* UseCaseError.swift */,
 				008C28932B335B0900F81755 /* EmptyAction.swift */,
@@ -242,6 +271,8 @@
 			isa = PBXGroup;
 			children = (
 				008C288A2B33526500F81755 /* View+LoadingState.swift */,
+				008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */,
+				008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -252,6 +283,8 @@
 				008C288C2B3352A200F81755 /* LoadingState.swift */,
 				008C288F2B33530900F81755 /* FailureView.swift */,
 				008C28912B33533400F81755 /* LoadingView.swift */,
+				008C28EB2B337BAC00F81755 /* MyAsyncImage.swift */,
+				008C28ED2B3385E800F81755 /* ListView.swift */,
 			);
 			path = Common;
 			sourceTree = "<group>";
@@ -320,6 +353,11 @@
 		008C28A22B336BD100F81755 /* Local */ = {
 			isa = PBXGroup;
 			children = (
+				008C28E32B3374F600F81755 /* PetsType.swift */,
+				008C28E72B33772900F81755 /* Gender.swift */,
+				008C28E92B33783C00F81755 /* Size.swift */,
+				008C28FC2B33945D00F81755 /* PitsFilter.swift */,
+				008C28E52B33755300F81755 /* Pet.swift */,
 			);
 			path = Local;
 			sourceTree = "<group>";
@@ -364,8 +402,28 @@
 		008C28BA2B336BD100F81755 /* Presentation */ = {
 			isa = PBXGroup;
 			children = (
+				008C28E02B33703800F81755 /* Pets */,
 			);
 			path = Presentation;
+			sourceTree = "<group>";
+		};
+		008C28E02B33703800F81755 /* Pets */ = {
+			isa = PBXGroup;
+			children = (
+				008C28F32B338B3D00F81755 /* PetsView.swift */,
+				008C28F52B338B5900F81755 /* PetsViewModel.swift */,
+				008C28F12B33880C00F81755 /* PetsListView.swift */,
+				008C28E12B33705E00F81755 /* PetCellView.swift */,
+			);
+			path = Pets;
+			sourceTree = "<group>";
+		};
+		008C28F92B338F3300F81755 /* Controls */ = {
+			isa = PBXGroup;
+			children = (
+				008C28F72B338F2D00F81755 /* TabSegmentedControl.swift */,
+			);
+			path = Controls;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -444,33 +502,47 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				008C28EA2B33783C00F81755 /* Size.swift in Sources */,
 				008C28692B3337B800F81755 /* Token.swift in Sources */,
 				008C28432B33294800F81755 /* ContentView.swift in Sources */,
 				008C28412B33294800F81755 /* Pet_FinderApp.swift in Sources */,
+				008C28F42B338B3D00F81755 /* PetsView.swift in Sources */,
 				008C28DE2B336CC700F81755 /* PetDependencyInjection.swift in Sources */,
 				008C287C2B33420D00F81755 /* Variables.swift in Sources */,
 				008C286F2B333ABA00F81755 /* DependencyInjector.swift in Sources */,
+				008C28F82B338F2D00F81755 /* TabSegmentedControl.swift in Sources */,
 				008C288D2B3352A200F81755 /* LoadingState.swift in Sources */,
 				008C28882B334E2600F81755 /* Image+Images.swift in Sources */,
 				008C28902B33530900F81755 /* FailureView.swift in Sources */,
 				008C28582B33315300F81755 /* DomainWrapper.swift in Sources */,
+				008C28F62B338B5900F81755 /* PetsViewModel.swift in Sources */,
 				008C286C2B3337E300F81755 /* API.swift in Sources */,
 				008C28602B33366500F81755 /* APIError.swift in Sources */,
 				008C288B2B33526500F81755 /* View+LoadingState.swift in Sources */,
+				008C28EC2B337BAC00F81755 /* MyAsyncImage.swift in Sources */,
 				008C28782B333E7500F81755 /* DependencyManager.swift in Sources */,
 				008C28662B3336BA00F81755 /* NetworkManager.swift in Sources */,
+				008C28E62B33755300F81755 /* Pet.swift in Sources */,
 				008C287E2B334CE800F81755 /* RemoteDataSource.swift in Sources */,
+				008C28FD2B33945D00F81755 /* PitsFilter.swift in Sources */,
+				008C29012B339EA500F81755 /* View+NavigationTitleBackground.swift in Sources */,
+				008C28E22B33705E00F81755 /* PetCellView.swift in Sources */,
+				008C28EE2B3385E800F81755 /* ListView.swift in Sources */,
 				008C28832B334D4B00F81755 /* UseCaseError.swift in Sources */,
 				008C28712B333DBC00F81755 /* Inject.swift in Sources */,
 				008C28862B334E0200F81755 /* Color+Colors.swift in Sources */,
 				008C28922B33533400F81755 /* LoadingView.swift in Sources */,
 				008C285B2B33319C00F81755 /* APIConfiguration.swift in Sources */,
 				008C28642B3336A100F81755 /* ResponseDTO.swift in Sources */,
+				008C28F22B33880C00F81755 /* PetsListView.swift in Sources */,
 				008C28942B335B0900F81755 /* EmptyAction.swift in Sources */,
+				008C28FB2B3390F100F81755 /* View+OptionalAnimation.swift in Sources */,
 				008C28752B333DE700F81755 /* Clear.swift in Sources */,
 				008C28732B333DD100F81755 /* Provide.swift in Sources */,
 				008C28622B33367E00F81755 /* RequestDTO.swift in Sources */,
 				008C28802B334D0700F81755 /* Repository.swift in Sources */,
+				008C28E42B3374F600F81755 /* PetsType.swift in Sources */,
+				008C28E82B33772900F81755 /* Gender.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -607,6 +679,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
@@ -636,6 +709,7 @@
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",

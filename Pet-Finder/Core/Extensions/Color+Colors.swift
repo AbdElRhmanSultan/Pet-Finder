@@ -11,5 +11,8 @@ extension Color {
     
     class Items {
         static let background = Color("background")
+        
+        static let textBlack = Color("Text Black")
+        static let selectedTab = Color("Selected Tab")
     }
 }
