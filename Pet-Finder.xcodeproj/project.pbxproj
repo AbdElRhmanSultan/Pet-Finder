@@ -36,6 +36,7 @@
 		008C28902B33530900F81755 /* FailureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C288F2B33530900F81755 /* FailureView.swift */; };
 		008C28922B33533400F81755 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28912B33533400F81755 /* LoadingView.swift */; };
 		008C28942B335B0900F81755 /* EmptyAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28932B335B0900F81755 /* EmptyAction.swift */; };
+		008C28DE2B336CC700F81755 /* PetDependencyInjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -68,6 +69,7 @@
 		008C288F2B33530900F81755 /* FailureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureView.swift; sourceTree = "<group>"; };
 		008C28912B33533400F81755 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
 		008C28932B335B0900F81755 /* EmptyAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyAction.swift; sourceTree = "<group>"; };
+		008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDependencyInjection.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -268,6 +270,7 @@
 		008C28982B336BD100F81755 /* DI */ = {
 			isa = PBXGroup;
 			children = (
+				008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */,
 			);
 			path = DI;
 			sourceTree = "<group>";
@@ -444,6 +447,7 @@
 				008C28692B3337B800F81755 /* Token.swift in Sources */,
 				008C28432B33294800F81755 /* ContentView.swift in Sources */,
 				008C28412B33294800F81755 /* Pet_FinderApp.swift in Sources */,
+				008C28DE2B336CC700F81755 /* PetDependencyInjection.swift in Sources */,
 				008C287C2B33420D00F81755 /* Variables.swift in Sources */,
 				008C286F2B333ABA00F81755 /* DependencyInjector.swift in Sources */,
 				008C288D2B3352A200F81755 /* LoadingState.swift in Sources */,

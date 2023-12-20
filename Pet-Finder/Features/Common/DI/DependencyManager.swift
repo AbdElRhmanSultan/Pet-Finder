@@ -19,7 +19,7 @@ struct DependencyManager {
     }
     
     private func initializeDependencies() {
-        
+        _ = PetDependencyInjection(networkManager: networkManager)
     }
     
 }
