@@ -26,6 +26,9 @@
 		008C28752B333DE700F81755 /* Clear.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28742B333DE700F81755 /* Clear.swift */; };
 		008C28782B333E7500F81755 /* DependencyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28772B333E7500F81755 /* DependencyManager.swift */; };
 		008C287C2B33420D00F81755 /* Variables.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C287B2B33420D00F81755 /* Variables.swift */; };
+		008C287E2B334CE800F81755 /* RemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C287D2B334CE800F81755 /* RemoteDataSource.swift */; };
+		008C28802B334D0700F81755 /* Repository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C287F2B334D0700F81755 /* Repository.swift */; };
+		008C28832B334D4B00F81755 /* UseCaseError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28822B334D4B00F81755 /* UseCaseError.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -48,6 +51,9 @@
 		008C28742B333DE700F81755 /* Clear.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clear.swift; sourceTree = "<group>"; };
 		008C28772B333E7500F81755 /* DependencyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyManager.swift; sourceTree = "<group>"; };
 		008C287B2B33420D00F81755 /* Variables.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Variables.swift; sourceTree = "<group>"; };
+		008C287D2B334CE800F81755 /* RemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteDataSource.swift; sourceTree = "<group>"; };
+		008C287F2B334D0700F81755 /* Repository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repository.swift; sourceTree = "<group>"; };
+		008C28822B334D4B00F81755 /* UseCaseError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseError.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -99,6 +105,7 @@
 		008C28512B332EFF00F81755 /* Core */ = {
 			isa = PBXGroup;
 			children = (
+				008C28812B334D3600F81755 /* Presentation */,
 				008C286D2B333AAF00F81755 /* DependencyInjector */,
 				008C28552B33313A00F81755 /* Data */,
 				008C28532B332FA900F81755 /* Resources */,
@@ -147,6 +154,8 @@
 				008C28592B33318400F81755 /* Network */,
 				008C28572B33315300F81755 /* DomainWrapper.swift */,
 				008C286B2B3337E300F81755 /* API.swift */,
+				008C287D2B334CE800F81755 /* RemoteDataSource.swift */,
+				008C287F2B334D0700F81755 /* Repository.swift */,
 			);
 			path = Domain;
 			sourceTree = "<group>";
@@ -205,6 +214,14 @@
 				008C287B2B33420D00F81755 /* Variables.swift */,
 			);
 			path = Data;
+			sourceTree = "<group>";
+		};
+		008C28812B334D3600F81755 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				008C28822B334D4B00F81755 /* UseCaseError.swift */,
+			);
+			path = Presentation;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -293,12 +310,15 @@
 				008C28602B33366500F81755 /* APIError.swift in Sources */,
 				008C28782B333E7500F81755 /* DependencyManager.swift in Sources */,
 				008C28662B3336BA00F81755 /* NetworkManager.swift in Sources */,
+				008C287E2B334CE800F81755 /* RemoteDataSource.swift in Sources */,
+				008C28832B334D4B00F81755 /* UseCaseError.swift in Sources */,
 				008C28712B333DBC00F81755 /* Inject.swift in Sources */,
 				008C285B2B33319C00F81755 /* APIConfiguration.swift in Sources */,
 				008C28642B3336A100F81755 /* ResponseDTO.swift in Sources */,
 				008C28752B333DE700F81755 /* Clear.swift in Sources */,
 				008C28732B333DD100F81755 /* Provide.swift in Sources */,
 				008C28622B33367E00F81755 /* RequestDTO.swift in Sources */,
+				008C28802B334D0700F81755 /* Repository.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
