@@ -150,6 +150,7 @@
 			isa = PBXGroup;
 			children = (
 				008C28762B333E6500F81755 /* Common */,
+				008C28972B336BD100F81755 /* Pets */,
 			);
 			path = Features;
 			sourceTree = "<group>";
@@ -251,6 +252,117 @@
 				008C28912B33533400F81755 /* LoadingView.swift */,
 			);
 			path = Common;
+			sourceTree = "<group>";
+		};
+		008C28972B336BD100F81755 /* Pets */ = {
+			isa = PBXGroup;
+			children = (
+				008C28982B336BD100F81755 /* DI */,
+				008C289A2B336BD100F81755 /* Data */,
+				008C28B02B336BD100F81755 /* Domain */,
+				008C28BA2B336BD100F81755 /* Presentation */,
+			);
+			path = Pets;
+			sourceTree = "<group>";
+		};
+		008C28982B336BD100F81755 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		008C289A2B336BD100F81755 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				008C289B2B336BD100F81755 /* DataSources */,
+				008C289F2B336BD100F81755 /* Repositories */,
+				008C28A12B336BD100F81755 /* Models */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		008C289B2B336BD100F81755 /* DataSources */ = {
+			isa = PBXGroup;
+			children = (
+				008C289C2B336BD100F81755 /* Remote */,
+			);
+			path = DataSources;
+			sourceTree = "<group>";
+		};
+		008C289C2B336BD100F81755 /* Remote */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Remote;
+			sourceTree = "<group>";
+		};
+		008C289F2B336BD100F81755 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		008C28A12B336BD100F81755 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				008C28A22B336BD100F81755 /* Local */,
+				008C28A72B336BD100F81755 /* Mappers */,
+				008C28A92B336BD100F81755 /* Remote */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		008C28A22B336BD100F81755 /* Local */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Local;
+			sourceTree = "<group>";
+		};
+		008C28A72B336BD100F81755 /* Mappers */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Mappers;
+			sourceTree = "<group>";
+		};
+		008C28A92B336BD100F81755 /* Remote */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Remote;
+			sourceTree = "<group>";
+		};
+		008C28B02B336BD100F81755 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				008C28B12B336BD100F81755 /* Repositories */,
+				008C28B32B336BD100F81755 /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		008C28B12B336BD100F81755 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		008C28B32B336BD100F81755 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		008C28BA2B336BD100F81755 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Presentation;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
