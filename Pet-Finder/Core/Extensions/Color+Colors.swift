@@ -9,4 +9,7 @@ import SwiftUI
 
 extension Color {
     
+    class Items {
+        static let background = Color("background")
+    }
 }

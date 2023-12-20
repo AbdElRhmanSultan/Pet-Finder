@@ -9,4 +9,5 @@ import SwiftUI
 
 extension Image {
     
+    static let failure = Image("failure-img")
 }
