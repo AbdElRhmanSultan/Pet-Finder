@@ -9,12 +9,14 @@ import SwiftUI
 
 @main
 struct Pet_FinderApp: App {
+    
+    init() {
+        initializeDependencies()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .onAppear {
-                    initializeDependencies()
-                }
         }
     }
 }
