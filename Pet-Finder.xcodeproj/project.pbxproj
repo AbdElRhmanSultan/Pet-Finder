@@ -11,6 +11,7 @@
 		008C28432B33294800F81755 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28422B33294800F81755 /* ContentView.swift */; };
 		008C28452B33294900F81755 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 008C28442B33294900F81755 /* Assets.xcassets */; };
 		008C28482B33294900F81755 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 008C28472B33294900F81755 /* Preview Assets.xcassets */; };
+		008C28502B332E8600F81755 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 008C284F2B332E8600F81755 /* Alamofire */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -26,6 +27,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				008C28502B332E8600F81755 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -83,6 +85,9 @@
 			dependencies = (
 			);
 			name = "Pet-Finder";
+			packageProductDependencies = (
+				008C284F2B332E8600F81755 /* Alamofire */,
+			);
 			productName = "Pet-Finder";
 			productReference = 008C283D2B33294800F81755 /* Pet-Finder.app */;
 			productType = "com.apple.product-type.application";
@@ -111,6 +116,9 @@
 				Base,
 			);
 			mainGroup = 008C28342B33294800F81755;
+			packageReferences = (
+				008C284E2B332E8600F81755 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
 			productRefGroup = 008C283E2B33294800F81755 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -339,6 +347,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		008C284E2B332E8600F81755 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		008C284F2B332E8600F81755 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 008C284E2B332E8600F81755 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 008C28352B33294800F81755 /* Project object */;
 }
