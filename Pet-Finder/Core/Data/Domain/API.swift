@@ -18,7 +18,6 @@ protocol API {
 extension API {
     
     func sendAuthorizedAPICall(request: RequestDTO) throws -> APIDataPublisher {
-        /*@Inject*/ var token: Token = .init(token: "")
         return networkManager.sendAPICall(urlRequest: try request.asURLRequest(token: token))
     }
 }

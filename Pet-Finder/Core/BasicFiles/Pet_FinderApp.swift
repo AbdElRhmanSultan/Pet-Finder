@@ -12,6 +12,16 @@ struct Pet_FinderApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .onAppear {
+                    initializeDependencies()
+                }
         }
+    }
+}
+
+extension Pet_FinderApp {
+    
+    private func initializeDependencies() {
+        _ = DependencyManager.main
     }
 }
