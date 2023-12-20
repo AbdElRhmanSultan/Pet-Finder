@@ -53,9 +53,8 @@
 		008C283F2B33294800F81755 /* Pet-Finder */ = {
 			isa = PBXGroup;
 			children = (
-				008C28402B33294800F81755 /* Pet_FinderApp.swift */,
-				008C28422B33294800F81755 /* ContentView.swift */,
-				008C28442B33294900F81755 /* Assets.xcassets */,
+				008C28542B332FE900F81755 /* Features */,
+				008C28512B332EFF00F81755 /* Core */,
 				008C28462B33294900F81755 /* Preview Content */,
 			);
 			path = "Pet-Finder";
@@ -67,6 +66,39 @@
 				008C28472B33294900F81755 /* Preview Assets.xcassets */,
 			);
 			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		008C28512B332EFF00F81755 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				008C28532B332FA900F81755 /* Resources */,
+				008C28522B332F1D00F81755 /* BasicFiles */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		008C28522B332F1D00F81755 /* BasicFiles */ = {
+			isa = PBXGroup;
+			children = (
+				008C28402B33294800F81755 /* Pet_FinderApp.swift */,
+				008C28422B33294800F81755 /* ContentView.swift */,
+			);
+			path = BasicFiles;
+			sourceTree = "<group>";
+		};
+		008C28532B332FA900F81755 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				008C28442B33294900F81755 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		008C28542B332FE900F81755 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Features;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
