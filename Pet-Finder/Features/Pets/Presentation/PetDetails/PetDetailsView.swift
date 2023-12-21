@@ -99,8 +99,8 @@ struct PetDetailsView: View {
     }
     
     private var petWebsite: some View {
-        Button {
-            viewModel.onPetWebsiteClick()
+        NavigationLink {
+            WebViewPresenter(pet: viewModel.pet)
         } label: {
             Text("Pets Website")
                 .foregroundColor(.Items.textBlack)

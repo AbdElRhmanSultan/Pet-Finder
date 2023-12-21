@@ -31,7 +31,7 @@ extension Pet {
                                  type: .cat,
                                  imageURL: nil,
                                  address: "Cairo",
-                                 petDetailsURL: "www.linkenin.com",
+                                 petDetailsURL: "https://www.linkedin.com/feed/",
                                  size: .medium,
                                  color: "gray")
     

@@ -54,6 +54,7 @@
 		008C29042B339F9300F81755 /* PetDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29032B339F9300F81755 /* PetDetailsView.swift */; };
 		008C29062B339FA900F81755 /* PetDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29052B339FA900F81755 /* PetDetailsViewModel.swift */; };
 		008C29082B33A13400F81755 /* View+PlaceholderImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29072B33A13400F81755 /* View+PlaceholderImage.swift */; };
+		008C290A2B34613500F81755 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29092B34613500F81755 /* WebView.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -104,6 +105,7 @@
 		008C29032B339F9300F81755 /* PetDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailsView.swift; sourceTree = "<group>"; };
 		008C29052B339FA900F81755 /* PetDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailsViewModel.swift; sourceTree = "<group>"; };
 		008C29072B33A13400F81755 /* View+PlaceholderImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+PlaceholderImage.swift"; sourceTree = "<group>"; };
+		008C29092B34613500F81755 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -439,6 +441,7 @@
 			children = (
 				008C29032B339F9300F81755 /* PetDetailsView.swift */,
 				008C29052B339FA900F81755 /* PetDetailsViewModel.swift */,
+				008C29092B34613500F81755 /* WebView.swift */,
 			);
 			path = PetDetails;
 			sourceTree = "<group>";
@@ -525,6 +528,7 @@
 				008C28412B33294800F81755 /* Pet_FinderApp.swift in Sources */,
 				008C28F42B338B3D00F81755 /* PetsView.swift in Sources */,
 				008C28DE2B336CC700F81755 /* PetDependencyInjection.swift in Sources */,
+				008C290A2B34613500F81755 /* WebView.swift in Sources */,
 				008C287C2B33420D00F81755 /* Variables.swift in Sources */,
 				008C286F2B333ABA00F81755 /* DependencyInjector.swift in Sources */,
 				008C28F82B338F2D00F81755 /* TabSegmentedControl.swift in Sources */,
