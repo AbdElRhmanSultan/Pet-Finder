@@ -320,9 +320,9 @@
 		008C289A2B336BD100F81755 /* Data */ = {
 			isa = PBXGroup;
 			children = (
+				008C28A12B336BD100F81755 /* Models */,
 				008C289B2B336BD100F81755 /* DataSources */,
 				008C289F2B336BD100F81755 /* Repositories */,
-				008C28A12B336BD100F81755 /* Models */,
 			);
 			path = Data;
 			sourceTree = "<group>";
@@ -353,8 +353,8 @@
 			isa = PBXGroup;
 			children = (
 				008C28A22B336BD100F81755 /* Local */,
-				008C28A72B336BD100F81755 /* Mappers */,
 				008C28A92B336BD100F81755 /* Remote */,
+				008C28A72B336BD100F81755 /* Mappers */,
 			);
 			path = Models;
 			sourceTree = "<group>";
