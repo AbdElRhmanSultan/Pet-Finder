@@ -11,7 +11,7 @@ import Combine
 typealias SelectPetAction = ((Pet) -> Void)?
 class PetsViewModel: ObservableObject {
     
-    @Published var pets: [Pet] = Pet.listPlaceholder
+    @Published var pets: [Pet] = []
     
     @Published var selectedTap = 0 {
         didSet {
@@ -24,6 +24,7 @@ class PetsViewModel: ObservableObject {
     @Published var canGetMorePage = false
     
     @Inject var getAccessTokenUseCase: GetAccessTokenUseCase
+    @Inject var getPetsUseCase: GetPetsUseCase
     
     var allPets = Pet.listPlaceholder
     
@@ -36,19 +37,31 @@ class PetsViewModel: ObservableObject {
         }
     }
     
+    var pageNumber = 1
+    
     private var cancellable = Set<AnyCancellable>()
     
-    func onAppear() {
-        getAccessToken()
-    }
+    var showList: Bool { !loadingState.isLoading || !pets.isEmpty }
     
-    func onPetSelected(pet: Pet) {
-        print("onPetSelected")
-        print(pet.name)
+    func onAppear() {
+        if token == nil {
+            getAccessToken()
+        } else {
+            getPets()
+        }
     }
     
     func getNewOrdersPage() {
-        print("getNewOrdersPage")
+        pageNumber += 1
+        getPets()
+    }
+}
+
+extension PetsViewModel {
+    private func onFilterChanged() {
+        pageNumber = 1
+        pets = []
+        getPets()
     }
 }
 
@@ -70,7 +83,7 @@ extension PetsViewModel {
     private func configureResultData(result: AccessToken) {
         loadingState = .loaded
         token = Token(token: result.accessToken)
-        print(result.accessToken)
+        getPets()
     }
 }
 
@@ -82,10 +95,33 @@ extension PetsViewModel: UseCaseViewModel {
 }
 
 extension PetsViewModel {
-    private func onFilterChanged() {
-        print("onFilterChanged")
-        pets = filter == .all ? allPets : allPets.filter({ pet in
-            pet.type.rawValue == filter.filterName.rawValue.lowercased()
-        })
+    func getPets() {
+        do {
+            
+            if loadingState.isLoading {
+                return
+            }
+            
+            loadingState = .loading
+            canGetMorePage = false
+            
+            let filterType = PetsType(rawValue: filter.filterName.rawValue.lowercased())
+            
+            try getPetsUseCase.execute(with: GetPets(type: filter == .all ? nil : filterType, page: pageNumber))
+                .sink(receiveCompletion: handleUseCaseCompletion,
+                      receiveValue: configureGetPetsResultData)
+                .store(in: &cancellable)
+        }
+        catch {
+            loadingState = .failed
+        }
+    }
+    
+    private func configureGetPetsResultData(result: GetPetsResult) {
+        loadingState = .loaded
+        
+        pets.append(contentsOf: result.pets)
+        
+        canGetMorePage = result.canGetMore
     }
 }

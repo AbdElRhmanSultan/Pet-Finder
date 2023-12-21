@@ -19,5 +19,7 @@ extension Image {
     static let rabbitPlaceholder = Image("rabbit-placeholder-img")
     static let birdPlaceholder = Image("bird-placeholder-img")
     
+    static let unknownAnimal = Image("unknown-img")
+    
     static let noData = Image("no-data-img")
 }

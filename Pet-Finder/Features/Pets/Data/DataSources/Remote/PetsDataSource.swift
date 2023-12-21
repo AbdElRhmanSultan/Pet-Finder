@@ -13,6 +13,7 @@ import Combine
 protocol IPetsDataSource {
     func getAccessToken(getAccessToken: GetAccessToken) throws -> AnyPublisher<GetAccessTokenResponseDTO, APIError>
     
+    func getPets(getPets: GetPets) throws -> AnyPublisher<GetPetsResponseDTO, APIError>
 }
 
 class PetsDataSource: IPetsDataSource, RemoteDataSource {
@@ -26,6 +27,13 @@ class PetsDataSource: IPetsDataSource, RemoteDataSource {
     func getAccessToken(getAccessToken: GetAccessToken) throws -> AnyPublisher<GetAccessTokenResponseDTO, APIError> {
         try api.getAccessTokenRequest(request: getAccessToken.toRequestDTO())
             .decode(type: GetAccessTokenResponseDTO.self, decoder: JSONDecoder())
+            .mapError(mapError)
+            .eraseToAnyPublisher()
+    }
+    
+    func getPets(getPets: GetPets) throws -> AnyPublisher<GetPetsResponseDTO, APIError> {
+        try api.getPetsRequest(request: getPets.toRequestDTO())
+            .decode(type: GetPetsResponseDTO.self, decoder: JSONDecoder())
             .mapError(mapError)
             .eraseToAnyPublisher()
     }

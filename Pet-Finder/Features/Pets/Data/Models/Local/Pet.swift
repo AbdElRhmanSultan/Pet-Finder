@@ -9,15 +9,15 @@ import Foundation
 
 struct Pet: Identifiable {
     
-    let id = UUID().uuidString
-    let name: String
-    let gender: Gender
-    let type: PetsType
-    let imageURL: String?
-    let address: String
-    let petDetailsURL: String?
-    let size: Size
-    let color: String
+    var id = UUID().uuidString
+    var name: String
+    var gender: Gender?
+    var type: PetsType?
+    var imageURL: String?
+    var address: String
+    var petDetailsURL: String?
+    var size: Size?
+    var color: String
     
     var hasImage: Bool { imageURL != nil }
     var hasDetails: Bool { petDetailsURL != nil }

@@ -10,4 +10,6 @@ import Combine
 
 protocol IPetsRepository: Repository {
     func getAccessToken(getAccessToken: GetAccessToken) throws -> AnyPublisher<AccessToken, UseCaseError>
+    
+    func getPets(getPets: GetPets) throws -> AnyPublisher<GetPetsResult, UseCaseError>
 }

@@ -11,7 +11,11 @@ extension View {
     
     func getPetPlaceholderImage(pet: Pet) -> Image {
         
-        switch pet.type {
+        if pet.type == nil {
+            return Image.unknownAnimal
+        }
+        
+        switch pet.type! {
             
         case .cat: return .catPlaceholder
             

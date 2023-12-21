@@ -50,7 +50,7 @@ struct PetDetailsView: View {
     
     private var asyncImage: some View {
         MyAsyncImage(url: viewModel.pet.imageURL!,
-                     size: CGSize(width: 43, height: 43))
+                     size: CGSize(width: 300, height: 300))
         .clipShape(Circle())
     }
     
@@ -70,7 +70,11 @@ struct PetDetailsView: View {
         HStack(spacing: 4) {
             
             Text("Size: ")
-            Text(viewModel.pet.size.rawValue)
+            if viewModel.pet.size != nil {
+                Text(viewModel.pet.size!.rawValue)
+            } else {
+                Text("NA")
+            }
         }
         .font(.body)
         .foregroundColor(.Items.textBlack)

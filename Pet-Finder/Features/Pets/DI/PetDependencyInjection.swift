@@ -27,5 +27,7 @@ struct PetDependencyInjection {
         let repository = PetsRepository(petsDataSource: dataSource)
         
         @Provide var getAccessTokenUseCase = GetAccessTokenUseCase(repository: repository)
+        
+        @Provide var getPetsUseCase = GetPetsUseCase(repository: repository)
     }
 }

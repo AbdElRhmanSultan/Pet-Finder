@@ -23,4 +23,11 @@ class PetsRepository: IPetsRepository {
             .mapError(mapError)
             .eraseToAnyPublisher()
     }
+    
+    func getPets(getPets: GetPets) throws -> AnyPublisher<GetPetsResult, UseCaseError> {
+        try petsDataSource.getPets(getPets: getPets)
+            .tryMap( { $0.toDomain() } )
+            .mapError(mapError)
+            .eraseToAnyPublisher()
+    }
 }

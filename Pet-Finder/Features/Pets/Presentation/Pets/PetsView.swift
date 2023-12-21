@@ -16,12 +16,16 @@ struct PetsView: View {
             
             VStack {
                 filter
+                    .disabled(viewModel.loadingState.isLoading)
                 
                 ScrollView {
                     
                     VStack(spacing: 8) {
                         
-                        list
+                        if viewModel.showList {
+                            list
+                                .disabled(viewModel.loadingState.isLoading)
+                        }
                         
                         if viewModel.canGetMorePage {
                             LazyVStack(spacing: 8) {
@@ -51,8 +55,7 @@ struct PetsView: View {
     }
     
     private var list: some View {
-        PetsListView(pets: viewModel.pets,
-                     selectAction: viewModel.onPetSelected)
+        PetsListView(pets: viewModel.pets)
     }
 }
 

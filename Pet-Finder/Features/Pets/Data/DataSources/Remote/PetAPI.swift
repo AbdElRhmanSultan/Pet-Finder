@@ -10,6 +10,8 @@ import Combine
 
 protocol IPetsAPI: API {
     func getAccessTokenRequest(request: GetAccessTokenRequestDTO) throws -> AnyPublisher<Data, APIError>
+    
+    func getPetsRequest(request: GetPetsRequestDTO) throws -> AnyPublisher<Data, APIError>
 }
 
 
@@ -22,6 +24,10 @@ class PetsAPI: IPetsAPI {
     }
     
     func getAccessTokenRequest(request: GetAccessTokenRequestDTO) throws -> AnyPublisher<Data, APIError> {
+        try sendAuthorizedAPICall(request: request)
+    }
+    
+    func getPetsRequest(request: GetPetsRequestDTO) throws -> AnyPublisher<Data, APIError> {
         try sendAuthorizedAPICall(request: request)
     }
 }

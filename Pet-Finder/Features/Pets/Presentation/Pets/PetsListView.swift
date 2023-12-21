@@ -11,8 +11,6 @@ struct PetsListView: View {
     
     var pets: [Pet]
     
-    var selectAction: SelectPetAction = nil
-    
     var body: some View {
         ListView(dataArray: pets) {
             list

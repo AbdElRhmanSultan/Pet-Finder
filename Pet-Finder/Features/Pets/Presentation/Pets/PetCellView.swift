@@ -49,7 +49,7 @@ struct PetCellView: View {
     
     private var asyncImage: some View {
         MyAsyncImage(url: pet.imageURL!,
-                     size: CGSize(width: 43, height: 43))
+                     size: CGSize(width: 100, height: 100))
         .clipShape(Circle())
     }
     
@@ -69,7 +69,11 @@ struct PetCellView: View {
         HStack(spacing: 4) {
             
             Text("Gender: ")
-            Text(pet.gender.rawValue)
+            if pet.gender != nil {
+                Text(pet.gender!.rawValue)
+            } else {
+                Text("NA")
+            }
         }
         .font(.body)
         .foregroundColor(.Items.textBlack)
@@ -80,7 +84,11 @@ struct PetCellView: View {
         HStack(spacing: 4) {
             
             Text("Type: ")
-            Text(pet.type.rawValue)
+            if pet.type != nil {
+                Text(pet.type!.rawValue)
+            } else {
+                Text("NA")
+            }
         }
         .font(.body)
         .foregroundColor(.Items.textBlack)
