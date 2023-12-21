@@ -40,6 +40,9 @@ struct PetsView: View {
             .navigationBarTitleDisplayMode(.inline)
             .navigationBarBackground(Color.Items.selectedTab)
         }
+        .onAppear { viewModel.onAppear() }
+        .withLoadingState(loadingState: viewModel.loadingState,
+                          failureViewClickAction: viewModel.onAppear)
     }
     
     private var filter: some View {

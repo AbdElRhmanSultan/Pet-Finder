@@ -31,7 +31,7 @@ extension Pet {
                                  type: .cat,
                                  imageURL: nil,
                                  address: "Cairo",
-                                 petDetailsURL: "https://www.linkedin.com/feed/",
+                                 petDetailsURL: "https://www.petfinder.com/cat/ronan-70112590/il/dekalb/tails-humane-society-il241/?referrer_id=33bde86a-6d26-4117-8aa6-8a14bf986163&utm_source=api&utm_medium=partnership&utm_content=33bde86a-6d26-4117-8aa6-8a14bf986163",
                                  size: .medium,
                                  color: "gray")
     
@@ -42,7 +42,7 @@ extension Pet {
             type: .cat,
             imageURL: nil,
             address: "Cairo",
-            petDetailsURL: "www.linkenin.com",
+            petDetailsURL: "https://www.petfinder.com/cat/ronan-70112590/il/dekalb/tails-humane-society-il241/?referrer_id=33bde86a-6d26-4117-8aa6-8a14bf986163&utm_source=api&utm_medium=partnership&utm_content=33bde86a-6d26-4117-8aa6-8a14bf986163",
             size: .medium,
             color: "gray"),
         Pet(name: "dog",
@@ -50,7 +50,7 @@ extension Pet {
             type: .dog,
             imageURL: nil,
             address: "Cairo",
-            petDetailsURL: "www.linkenin.com",
+            petDetailsURL: "https://www.petfinder.com/cat/ronan-70112590/il/dekalb/tails-humane-society-il241/?referrer_id=33bde86a-6d26-4117-8aa6-8a14bf986163&utm_source=api&utm_medium=partnership&utm_content=33bde86a-6d26-4117-8aa6-8a14bf986163",
             size: .medium,
             color: "gray"),
         Pet(name: "horse",
@@ -58,7 +58,7 @@ extension Pet {
             type: .horse,
             imageURL: nil,
             address: "Cairo",
-            petDetailsURL: "www.linkenin.com",
+            petDetailsURL: "https://www.petfinder.com/cat/ronan-70112590/il/dekalb/tails-humane-society-il241/?referrer_id=33bde86a-6d26-4117-8aa6-8a14bf986163&utm_source=api&utm_medium=partnership&utm_content=33bde86a-6d26-4117-8aa6-8a14bf986163",
             size: .medium,
             color: "gray"),
         Pet(name: "rabbit",
@@ -66,7 +66,7 @@ extension Pet {
             type: .rabbit,
             imageURL: nil,
             address: "Cairo",
-            petDetailsURL: "www.linkenin.com",
+            petDetailsURL: "https://www.petfinder.com/cat/ronan-70112590/il/dekalb/tails-humane-society-il241/?referrer_id=33bde86a-6d26-4117-8aa6-8a14bf986163&utm_source=api&utm_medium=partnership&utm_content=33bde86a-6d26-4117-8aa6-8a14bf986163",
             size: .medium,
             color: "gray"),
         Pet(name: "bird",
@@ -74,7 +74,7 @@ extension Pet {
             type: .bird,
             imageURL: nil,
             address: "Cairo",
-            petDetailsURL: "www.linkenin.com",
+            petDetailsURL: "https://www.petfinder.com/cat/ronan-70112590/il/dekalb/tails-humane-society-il241/?referrer_id=33bde86a-6d26-4117-8aa6-8a14bf986163&utm_source=api&utm_medium=partnership&utm_content=33bde86a-6d26-4117-8aa6-8a14bf986163",
             size: .medium,
             color: "gray")
     ]

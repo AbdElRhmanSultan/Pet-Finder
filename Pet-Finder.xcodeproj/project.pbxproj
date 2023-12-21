@@ -55,6 +55,17 @@
 		008C29062B339FA900F81755 /* PetDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29052B339FA900F81755 /* PetDetailsViewModel.swift */; };
 		008C29082B33A13400F81755 /* View+PlaceholderImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29072B33A13400F81755 /* View+PlaceholderImage.swift */; };
 		008C290A2B34613500F81755 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29092B34613500F81755 /* WebView.swift */; };
+		008C290C2B34701C00F81755 /* GetAccessTokenRequestDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C290B2B34701C00F81755 /* GetAccessTokenRequestDTO.swift */; };
+		008C290E2B34713D00F81755 /* GetAccessToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C290D2B34713D00F81755 /* GetAccessToken.swift */; };
+		008C29102B34721300F81755 /* PetsMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C290F2B34721300F81755 /* PetsMapper.swift */; };
+		008C29122B3472E500F81755 /* GetAccessTokenResponseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29112B3472E500F81755 /* GetAccessTokenResponseDTO.swift */; };
+		008C29142B34731F00F81755 /* AccessToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29132B34731F00F81755 /* AccessToken.swift */; };
+		008C29162B3473BC00F81755 /* PetsDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29152B3473BC00F81755 /* PetsDataSource.swift */; };
+		008C29182B3473E500F81755 /* PetAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29172B3473E500F81755 /* PetAPI.swift */; };
+		008C291A2B34759500F81755 /* IPetsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29192B34759500F81755 /* IPetsRepository.swift */; };
+		008C291C2B3475D100F81755 /* PetsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C291B2B3475D100F81755 /* PetsRepository.swift */; };
+		008C291E2B34785C00F81755 /* GetAccessTokenUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C291D2B34785C00F81755 /* GetAccessTokenUseCase.swift */; };
+		008C29202B347DD800F81755 /* UseCaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C291F2B347DD800F81755 /* UseCaseViewModel.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -106,6 +117,17 @@
 		008C29052B339FA900F81755 /* PetDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailsViewModel.swift; sourceTree = "<group>"; };
 		008C29072B33A13400F81755 /* View+PlaceholderImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+PlaceholderImage.swift"; sourceTree = "<group>"; };
 		008C29092B34613500F81755 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		008C290B2B34701C00F81755 /* GetAccessTokenRequestDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessTokenRequestDTO.swift; sourceTree = "<group>"; };
+		008C290D2B34713D00F81755 /* GetAccessToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessToken.swift; sourceTree = "<group>"; };
+		008C290F2B34721300F81755 /* PetsMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsMapper.swift; sourceTree = "<group>"; };
+		008C29112B3472E500F81755 /* GetAccessTokenResponseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessTokenResponseDTO.swift; sourceTree = "<group>"; };
+		008C29132B34731F00F81755 /* AccessToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessToken.swift; sourceTree = "<group>"; };
+		008C29152B3473BC00F81755 /* PetsDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsDataSource.swift; sourceTree = "<group>"; };
+		008C29172B3473E500F81755 /* PetAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetAPI.swift; sourceTree = "<group>"; };
+		008C29192B34759500F81755 /* IPetsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPetsRepository.swift; sourceTree = "<group>"; };
+		008C291B2B3475D100F81755 /* PetsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsRepository.swift; sourceTree = "<group>"; };
+		008C291D2B34785C00F81755 /* GetAccessTokenUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessTokenUseCase.swift; sourceTree = "<group>"; };
+		008C291F2B347DD800F81755 /* UseCaseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseViewModel.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -261,6 +283,7 @@
 				008C288E2B3352F200F81755 /* Common */,
 				008C28822B334D4B00F81755 /* UseCaseError.swift */,
 				008C28932B335B0900F81755 /* EmptyAction.swift */,
+				008C291F2B347DD800F81755 /* UseCaseViewModel.swift */,
 			);
 			path = Presentation;
 			sourceTree = "<group>";
@@ -338,6 +361,8 @@
 		008C289C2B336BD100F81755 /* Remote */ = {
 			isa = PBXGroup;
 			children = (
+				008C29152B3473BC00F81755 /* PetsDataSource.swift */,
+				008C29172B3473E500F81755 /* PetAPI.swift */,
 			);
 			path = Remote;
 			sourceTree = "<group>";
@@ -345,6 +370,7 @@
 		008C289F2B336BD100F81755 /* Repositories */ = {
 			isa = PBXGroup;
 			children = (
+				008C291B2B3475D100F81755 /* PetsRepository.swift */,
 			);
 			path = Repositories;
 			sourceTree = "<group>";
@@ -367,6 +393,8 @@
 				008C28E92B33783C00F81755 /* Size.swift */,
 				008C28FC2B33945D00F81755 /* PitsFilter.swift */,
 				008C28E52B33755300F81755 /* Pet.swift */,
+				008C290D2B34713D00F81755 /* GetAccessToken.swift */,
+				008C29132B34731F00F81755 /* AccessToken.swift */,
 			);
 			path = Local;
 			sourceTree = "<group>";
@@ -374,6 +402,7 @@
 		008C28A72B336BD100F81755 /* Mappers */ = {
 			isa = PBXGroup;
 			children = (
+				008C290F2B34721300F81755 /* PetsMapper.swift */,
 			);
 			path = Mappers;
 			sourceTree = "<group>";
@@ -381,6 +410,8 @@
 		008C28A92B336BD100F81755 /* Remote */ = {
 			isa = PBXGroup;
 			children = (
+				008C290B2B34701C00F81755 /* GetAccessTokenRequestDTO.swift */,
+				008C29112B3472E500F81755 /* GetAccessTokenResponseDTO.swift */,
 			);
 			path = Remote;
 			sourceTree = "<group>";
@@ -397,6 +428,7 @@
 		008C28B12B336BD100F81755 /* Repositories */ = {
 			isa = PBXGroup;
 			children = (
+				008C29192B34759500F81755 /* IPetsRepository.swift */,
 			);
 			path = Repositories;
 			sourceTree = "<group>";
@@ -404,6 +436,7 @@
 		008C28B32B336BD100F81755 /* UseCases */ = {
 			isa = PBXGroup;
 			children = (
+				008C291D2B34785C00F81755 /* GetAccessTokenUseCase.swift */,
 			);
 			path = UseCases;
 			sourceTree = "<group>";
@@ -523,6 +556,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				008C28EA2B33783C00F81755 /* Size.swift in Sources */,
+				008C290E2B34713D00F81755 /* GetAccessToken.swift in Sources */,
 				008C28692B3337B800F81755 /* Token.swift in Sources */,
 				008C28432B33294800F81755 /* ContentView.swift in Sources */,
 				008C28412B33294800F81755 /* Pet_FinderApp.swift in Sources */,
@@ -531,9 +565,12 @@
 				008C290A2B34613500F81755 /* WebView.swift in Sources */,
 				008C287C2B33420D00F81755 /* Variables.swift in Sources */,
 				008C286F2B333ABA00F81755 /* DependencyInjector.swift in Sources */,
+				008C29182B3473E500F81755 /* PetAPI.swift in Sources */,
 				008C28F82B338F2D00F81755 /* TabSegmentedControl.swift in Sources */,
 				008C288D2B3352A200F81755 /* LoadingState.swift in Sources */,
+				008C29102B34721300F81755 /* PetsMapper.swift in Sources */,
 				008C29082B33A13400F81755 /* View+PlaceholderImage.swift in Sources */,
+				008C291A2B34759500F81755 /* IPetsRepository.swift in Sources */,
 				008C28882B334E2600F81755 /* Image+Images.swift in Sources */,
 				008C28902B33530900F81755 /* FailureView.swift in Sources */,
 				008C28582B33315300F81755 /* DomainWrapper.swift in Sources */,
@@ -544,9 +581,13 @@
 				008C28602B33366500F81755 /* APIError.swift in Sources */,
 				008C288B2B33526500F81755 /* View+LoadingState.swift in Sources */,
 				008C28EC2B337BAC00F81755 /* MyAsyncImage.swift in Sources */,
+				008C290C2B34701C00F81755 /* GetAccessTokenRequestDTO.swift in Sources */,
+				008C291C2B3475D100F81755 /* PetsRepository.swift in Sources */,
 				008C28782B333E7500F81755 /* DependencyManager.swift in Sources */,
 				008C28662B3336BA00F81755 /* NetworkManager.swift in Sources */,
+				008C29202B347DD800F81755 /* UseCaseViewModel.swift in Sources */,
 				008C28E62B33755300F81755 /* Pet.swift in Sources */,
+				008C29122B3472E500F81755 /* GetAccessTokenResponseDTO.swift in Sources */,
 				008C287E2B334CE800F81755 /* RemoteDataSource.swift in Sources */,
 				008C28FD2B33945D00F81755 /* PitsFilter.swift in Sources */,
 				008C29012B339EA500F81755 /* View+NavigationTitleBackground.swift in Sources */,
@@ -557,6 +598,8 @@
 				008C28862B334E0200F81755 /* Color+Colors.swift in Sources */,
 				008C28922B33533400F81755 /* LoadingView.swift in Sources */,
 				008C285B2B33319C00F81755 /* APIConfiguration.swift in Sources */,
+				008C29162B3473BC00F81755 /* PetsDataSource.swift in Sources */,
+				008C29142B34731F00F81755 /* AccessToken.swift in Sources */,
 				008C28642B3336A100F81755 /* ResponseDTO.swift in Sources */,
 				008C28F22B33880C00F81755 /* PetsListView.swift in Sources */,
 				008C28942B335B0900F81755 /* EmptyAction.swift in Sources */,
@@ -565,6 +608,7 @@
 				008C28732B333DD100F81755 /* Provide.swift in Sources */,
 				008C28622B33367E00F81755 /* RequestDTO.swift in Sources */,
 				008C28802B334D0700F81755 /* Repository.swift in Sources */,
+				008C291E2B34785C00F81755 /* GetAccessTokenUseCase.swift in Sources */,
 				008C28E42B3374F600F81755 /* PetsType.swift in Sources */,
 				008C28E82B33772900F81755 /* Gender.swift in Sources */,
 			);

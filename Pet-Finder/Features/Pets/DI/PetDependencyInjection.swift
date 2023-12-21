@@ -20,5 +20,12 @@ struct PetDependencyInjection {
     
     private func initializeDependencies() {
         
+        let api = PetsAPI(networkManager: networkManager)
+        
+        let dataSource = PetsDataSource(api: api)
+        
+        let repository = PetsRepository(petsDataSource: dataSource)
+        
+        @Provide var getAccessTokenUseCase = GetAccessTokenUseCase(repository: repository)
     }
 }

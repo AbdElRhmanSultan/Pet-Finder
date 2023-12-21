@@ -6,6 +6,7 @@
 //
 
 import Foundation
+import Combine
 
 typealias SelectPetAction = ((Pet) -> Void)?
 class PetsViewModel: ObservableObject {
@@ -18,7 +19,11 @@ class PetsViewModel: ObservableObject {
         }
     }
     
+    @Published var loadingState: LoadingState = .loaded
+    
     @Published var canGetMorePage = false
+    
+    @Inject var getAccessTokenUseCase: GetAccessTokenUseCase
     
     var allPets = Pet.listPlaceholder
     
@@ -31,6 +36,12 @@ class PetsViewModel: ObservableObject {
         }
     }
     
+    private var cancellable = Set<AnyCancellable>()
+    
+    func onAppear() {
+        getAccessToken()
+    }
+    
     func onPetSelected(pet: Pet) {
         print("onPetSelected")
         print(pet.name)
@@ -38,6 +49,35 @@ class PetsViewModel: ObservableObject {
     
     func getNewOrdersPage() {
         print("getNewOrdersPage")
+    }
+}
+
+extension PetsViewModel {
+    
+    func getAccessToken() {
+        do {
+            loadingState = .loading
+            try getAccessTokenUseCase.execute(with: GetAccessToken())
+                .sink(receiveCompletion: handleUseCaseCompletion,
+                      receiveValue: configureResultData)
+                .store(in: &cancellable)
+        }
+        catch {
+            loadingState = .failed
+        }
+    }
+    
+    private func configureResultData(result: AccessToken) {
+        loadingState = .loaded
+        token = Token(token: result.accessToken)
+        print(result.accessToken)
+    }
+}
+
+extension PetsViewModel: UseCaseViewModel {
+    
+    func handleUseCaseFailure(error: Error) {
+        loadingState = .failed
     }
 }
 

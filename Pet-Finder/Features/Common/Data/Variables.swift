@@ -8,3 +8,7 @@
 import Foundation
 
 var token: Token?
+
+let clientIdKey = "u9ukKieZkBZjJQdrD21Y6K1ZER5DzEmCJdad3ziBU6gp5BJ3eD"
+let clientSecretKey = "Lw4AtGsMdU7pyZ5W24ZLv4ufU1KaLHyb5GJUNvfR"
+let grantTypeKey = "client_credentials"
