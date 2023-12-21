@@ -17,6 +17,7 @@ struct Pet: Identifiable {
     let address: String
     let petDetailsURL: String?
     let size: Size
+    let color: String
     
     var hasImage: Bool { imageURL != nil }
     var hasDetails: Bool { petDetailsURL != nil }
@@ -31,44 +32,50 @@ extension Pet {
                                  imageURL: nil,
                                  address: "Cairo",
                                  petDetailsURL: "www.linkenin.com",
-                                 size: .medium)
+                                 size: .medium,
+                                 color: "gray")
     
     
     static let listPlaceholder = [
         Pet(name: "cat",
-                                     gender: .male,
-                                     type: .cat,
-                                     imageURL: nil,
-                                     address: "Cairo",
-                                     petDetailsURL: "www.linkenin.com",
-                                     size: .medium),
+            gender: .male,
+            type: .cat,
+            imageURL: nil,
+            address: "Cairo",
+            petDetailsURL: "www.linkenin.com",
+            size: .medium,
+            color: "gray"),
         Pet(name: "dog",
-                                     gender: .female,
-                                     type: .dog,
-                                     imageURL: nil,
-                                     address: "Cairo",
-                                     petDetailsURL: "www.linkenin.com",
-                                     size: .medium),
+            gender: .female,
+            type: .dog,
+            imageURL: nil,
+            address: "Cairo",
+            petDetailsURL: "www.linkenin.com",
+            size: .medium,
+            color: "gray"),
         Pet(name: "horse",
-                                     gender: .male,
-                                     type: .horse,
-                                     imageURL: nil,
-                                     address: "Cairo",
-                                     petDetailsURL: "www.linkenin.com",
-                                     size: .medium),
+            gender: .male,
+            type: .horse,
+            imageURL: nil,
+            address: "Cairo",
+            petDetailsURL: "www.linkenin.com",
+            size: .medium,
+            color: "gray"),
         Pet(name: "rabbit",
-                                     gender: .female,
-                                     type: .rabbit,
-                                     imageURL: nil,
-                                     address: "Cairo",
-                                     petDetailsURL: "www.linkenin.com",
-                                     size: .medium),
+            gender: .female,
+            type: .rabbit,
+            imageURL: nil,
+            address: "Cairo",
+            petDetailsURL: "www.linkenin.com",
+            size: .medium,
+            color: "gray"),
         Pet(name: "bird",
-                                     gender: .male,
-                                     type: .bird,
-                                     imageURL: nil,
-                                     address: "Cairo",
-                                     petDetailsURL: "www.linkenin.com",
-                                     size: .medium)
+            gender: .male,
+            type: .bird,
+            imageURL: nil,
+            address: "Cairo",
+            petDetailsURL: "www.linkenin.com",
+            size: .medium,
+            color: "gray")
     ]
 }

@@ -38,7 +38,7 @@ struct PetCellView: View {
     @ViewBuilder
     private var image: some View {
         if !pet.hasImage {
-            getPetPlaceholderImage()
+            getPetPlaceholderImage(pet: pet)
                 .resizable()
                 .aspectRatio(contentMode: .fit)
         }
@@ -84,23 +84,6 @@ struct PetCellView: View {
         }
         .font(.body)
         .foregroundColor(.Items.textBlack)
-    }
-    
-    private func getPetPlaceholderImage() -> Image {
-        
-        switch pet.type {
-            
-        case .cat: return .catPlaceholder
-            
-        case .horse: return .horsePlaceholder
-            
-        case .dog: return .dogPlaceholder
-            
-        case .bird: return . birdPlaceholder
-            
-        case .rabbit: return .rabbitPlaceholder
-            
-        }
     }
 }
 

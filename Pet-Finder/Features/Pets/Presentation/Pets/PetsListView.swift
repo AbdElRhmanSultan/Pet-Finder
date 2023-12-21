@@ -22,11 +22,11 @@ struct PetsListView: View {
     private var list: some View {
         VStack(spacing: 16) {
             ForEach(pets) { pet in
-                Button(action: {
-                    selectAction?(pet)
-                }, label: {
+                NavigationLink {
+                    PetDetailsView(pet: pet)
+                } label: {
                     PetCellView(pet: pet)
-                })
+                }
             }
         }
     }

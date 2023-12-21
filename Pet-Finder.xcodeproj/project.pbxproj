@@ -51,6 +51,9 @@
 		008C28FB2B3390F100F81755 /* View+OptionalAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */; };
 		008C28FD2B33945D00F81755 /* PitsFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28FC2B33945D00F81755 /* PitsFilter.swift */; };
 		008C29012B339EA500F81755 /* View+NavigationTitleBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */; };
+		008C29042B339F9300F81755 /* PetDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29032B339F9300F81755 /* PetDetailsView.swift */; };
+		008C29062B339FA900F81755 /* PetDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29052B339FA900F81755 /* PetDetailsViewModel.swift */; };
+		008C29082B33A13400F81755 /* View+PlaceholderImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29072B33A13400F81755 /* View+PlaceholderImage.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -98,6 +101,9 @@
 		008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+OptionalAnimation.swift"; sourceTree = "<group>"; };
 		008C28FC2B33945D00F81755 /* PitsFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitsFilter.swift; sourceTree = "<group>"; };
 		008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+NavigationTitleBackground.swift"; sourceTree = "<group>"; };
+		008C29032B339F9300F81755 /* PetDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailsView.swift; sourceTree = "<group>"; };
+		008C29052B339FA900F81755 /* PetDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailsViewModel.swift; sourceTree = "<group>"; };
+		008C29072B33A13400F81755 /* View+PlaceholderImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+PlaceholderImage.swift"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -273,6 +279,7 @@
 				008C288A2B33526500F81755 /* View+LoadingState.swift */,
 				008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */,
 				008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */,
+				008C29072B33A13400F81755 /* View+PlaceholderImage.swift */,
 			);
 			path = View;
 			sourceTree = "<group>";
@@ -402,6 +409,7 @@
 		008C28BA2B336BD100F81755 /* Presentation */ = {
 			isa = PBXGroup;
 			children = (
+				008C29022B339F7500F81755 /* PetDetails */,
 				008C28E02B33703800F81755 /* Pets */,
 			);
 			path = Presentation;
@@ -424,6 +432,15 @@
 				008C28F72B338F2D00F81755 /* TabSegmentedControl.swift */,
 			);
 			path = Controls;
+			sourceTree = "<group>";
+		};
+		008C29022B339F7500F81755 /* PetDetails */ = {
+			isa = PBXGroup;
+			children = (
+				008C29032B339F9300F81755 /* PetDetailsView.swift */,
+				008C29052B339FA900F81755 /* PetDetailsViewModel.swift */,
+			);
+			path = PetDetails;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -512,11 +529,14 @@
 				008C286F2B333ABA00F81755 /* DependencyInjector.swift in Sources */,
 				008C28F82B338F2D00F81755 /* TabSegmentedControl.swift in Sources */,
 				008C288D2B3352A200F81755 /* LoadingState.swift in Sources */,
+				008C29082B33A13400F81755 /* View+PlaceholderImage.swift in Sources */,
 				008C28882B334E2600F81755 /* Image+Images.swift in Sources */,
 				008C28902B33530900F81755 /* FailureView.swift in Sources */,
 				008C28582B33315300F81755 /* DomainWrapper.swift in Sources */,
+				008C29042B339F9300F81755 /* PetDetailsView.swift in Sources */,
 				008C28F62B338B5900F81755 /* PetsViewModel.swift in Sources */,
 				008C286C2B3337E300F81755 /* API.swift in Sources */,
+				008C29062B339FA900F81755 /* PetDetailsViewModel.swift in Sources */,
 				008C28602B33366500F81755 /* APIError.swift in Sources */,
 				008C288B2B33526500F81755 /* View+LoadingState.swift in Sources */,
 				008C28EC2B337BAC00F81755 /* MyAsyncImage.swift in Sources */,
