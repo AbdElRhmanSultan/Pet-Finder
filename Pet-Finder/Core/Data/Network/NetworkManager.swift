@@ -57,6 +57,7 @@ class NetworkManager {
         case 400:
             throw APIError.badRequest
         case 401:
+            token = nil
             throw APIError.unauthorized
         case 403:
             throw APIError.forbidden

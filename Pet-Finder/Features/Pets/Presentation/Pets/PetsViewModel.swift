@@ -90,7 +90,11 @@ extension PetsViewModel {
 extension PetsViewModel: UseCaseViewModel {
     
     func handleUseCaseFailure(error: Error) {
-        loadingState = .failed
+        if token == nil {
+            getAccessToken()
+        } else {
+            loadingState = .failed
+        }
     }
 }
 
