@@ -1,0 +1,857 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		008C28412B33294800F81755 /* Pet_FinderApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28402B33294800F81755 /* Pet_FinderApp.swift */; };
+		008C28432B33294800F81755 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28422B33294800F81755 /* ContentView.swift */; };
+		008C28452B33294900F81755 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 008C28442B33294900F81755 /* Assets.xcassets */; };
+		008C28482B33294900F81755 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 008C28472B33294900F81755 /* Preview Assets.xcassets */; };
+		008C28502B332E8600F81755 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = 008C284F2B332E8600F81755 /* Alamofire */; };
+		008C28582B33315300F81755 /* DomainWrapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28572B33315300F81755 /* DomainWrapper.swift */; };
+		008C285B2B33319C00F81755 /* APIConfiguration.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C285A2B33319C00F81755 /* APIConfiguration.swift */; };
+		008C28602B33366500F81755 /* APIError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C285F2B33366500F81755 /* APIError.swift */; };
+		008C28622B33367E00F81755 /* RequestDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28612B33367E00F81755 /* RequestDTO.swift */; };
+		008C28642B3336A100F81755 /* ResponseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28632B3336A100F81755 /* ResponseDTO.swift */; };
+		008C28662B3336BA00F81755 /* NetworkManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28652B3336BA00F81755 /* NetworkManager.swift */; };
+		008C28692B3337B800F81755 /* Token.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28682B3337B800F81755 /* Token.swift */; };
+		008C286C2B3337E300F81755 /* API.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C286B2B3337E300F81755 /* API.swift */; };
+		008C286F2B333ABA00F81755 /* DependencyInjector.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C286E2B333ABA00F81755 /* DependencyInjector.swift */; };
+		008C28712B333DBC00F81755 /* Inject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28702B333DBC00F81755 /* Inject.swift */; };
+		008C28732B333DD100F81755 /* Provide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28722B333DD100F81755 /* Provide.swift */; };
+		008C28752B333DE700F81755 /* Clear.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28742B333DE700F81755 /* Clear.swift */; };
+		008C28782B333E7500F81755 /* DependencyManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28772B333E7500F81755 /* DependencyManager.swift */; };
+		008C287C2B33420D00F81755 /* Variables.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C287B2B33420D00F81755 /* Variables.swift */; };
+		008C287E2B334CE800F81755 /* RemoteDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C287D2B334CE800F81755 /* RemoteDataSource.swift */; };
+		008C28802B334D0700F81755 /* Repository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C287F2B334D0700F81755 /* Repository.swift */; };
+		008C28832B334D4B00F81755 /* UseCaseError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28822B334D4B00F81755 /* UseCaseError.swift */; };
+		008C28862B334E0200F81755 /* Color+Colors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28852B334E0200F81755 /* Color+Colors.swift */; };
+		008C28882B334E2600F81755 /* Image+Images.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28872B334E2600F81755 /* Image+Images.swift */; };
+		008C288B2B33526500F81755 /* View+LoadingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C288A2B33526500F81755 /* View+LoadingState.swift */; };
+		008C288D2B3352A200F81755 /* LoadingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C288C2B3352A200F81755 /* LoadingState.swift */; };
+		008C28902B33530900F81755 /* FailureView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C288F2B33530900F81755 /* FailureView.swift */; };
+		008C28922B33533400F81755 /* LoadingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28912B33533400F81755 /* LoadingView.swift */; };
+		008C28942B335B0900F81755 /* EmptyAction.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28932B335B0900F81755 /* EmptyAction.swift */; };
+		008C28DE2B336CC700F81755 /* PetDependencyInjection.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */; };
+		008C28E22B33705E00F81755 /* PetCellView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E12B33705E00F81755 /* PetCellView.swift */; };
+		008C28E42B3374F600F81755 /* PetsType.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E32B3374F600F81755 /* PetsType.swift */; };
+		008C28E62B33755300F81755 /* Pet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E52B33755300F81755 /* Pet.swift */; };
+		008C28E82B33772900F81755 /* Gender.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E72B33772900F81755 /* Gender.swift */; };
+		008C28EA2B33783C00F81755 /* Size.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28E92B33783C00F81755 /* Size.swift */; };
+		008C28EC2B337BAC00F81755 /* MyAsyncImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28EB2B337BAC00F81755 /* MyAsyncImage.swift */; };
+		008C28EE2B3385E800F81755 /* ListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28ED2B3385E800F81755 /* ListView.swift */; };
+		008C28F22B33880C00F81755 /* PetsListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F12B33880C00F81755 /* PetsListView.swift */; };
+		008C28F42B338B3D00F81755 /* PetsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F32B338B3D00F81755 /* PetsView.swift */; };
+		008C28F62B338B5900F81755 /* PetsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F52B338B5900F81755 /* PetsViewModel.swift */; };
+		008C28F82B338F2D00F81755 /* TabSegmentedControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28F72B338F2D00F81755 /* TabSegmentedControl.swift */; };
+		008C28FB2B3390F100F81755 /* View+OptionalAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */; };
+		008C28FD2B33945D00F81755 /* PitsFilter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C28FC2B33945D00F81755 /* PitsFilter.swift */; };
+		008C29012B339EA500F81755 /* View+NavigationTitleBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */; };
+		008C29042B339F9300F81755 /* PetDetailsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29032B339F9300F81755 /* PetDetailsView.swift */; };
+		008C29062B339FA900F81755 /* PetDetailsViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29052B339FA900F81755 /* PetDetailsViewModel.swift */; };
+		008C29082B33A13400F81755 /* View+PlaceholderImage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29072B33A13400F81755 /* View+PlaceholderImage.swift */; };
+		008C290A2B34613500F81755 /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29092B34613500F81755 /* WebView.swift */; };
+		008C290C2B34701C00F81755 /* GetAccessTokenRequestDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C290B2B34701C00F81755 /* GetAccessTokenRequestDTO.swift */; };
+		008C290E2B34713D00F81755 /* GetAccessToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C290D2B34713D00F81755 /* GetAccessToken.swift */; };
+		008C29102B34721300F81755 /* PetsMapper.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C290F2B34721300F81755 /* PetsMapper.swift */; };
+		008C29122B3472E500F81755 /* GetAccessTokenResponseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29112B3472E500F81755 /* GetAccessTokenResponseDTO.swift */; };
+		008C29142B34731F00F81755 /* AccessToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29132B34731F00F81755 /* AccessToken.swift */; };
+		008C29162B3473BC00F81755 /* PetsDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29152B3473BC00F81755 /* PetsDataSource.swift */; };
+		008C29182B3473E500F81755 /* PetAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29172B3473E500F81755 /* PetAPI.swift */; };
+		008C291A2B34759500F81755 /* IPetsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C29192B34759500F81755 /* IPetsRepository.swift */; };
+		008C291C2B3475D100F81755 /* PetsRepository.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C291B2B3475D100F81755 /* PetsRepository.swift */; };
+		008C291E2B34785C00F81755 /* GetAccessTokenUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C291D2B34785C00F81755 /* GetAccessTokenUseCase.swift */; };
+		008C29202B347DD800F81755 /* UseCaseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 008C291F2B347DD800F81755 /* UseCaseViewModel.swift */; };
+		00EA85C92B34A8D8007F5711 /* GetPetsRequestDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00EA85C82B34A8D8007F5711 /* GetPetsRequestDTO.swift */; };
+		00EA85CB2B34AAB1007F5711 /* GetPetsResponseDTO.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00EA85CA2B34AAB1007F5711 /* GetPetsResponseDTO.swift */; };
+		00EA85CD2B34AEB6007F5711 /* GetPets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00EA85CC2B34AEB6007F5711 /* GetPets.swift */; };
+		00EA85CF2B34AF41007F5711 /* GetPetsResult.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00EA85CE2B34AF41007F5711 /* GetPetsResult.swift */; };
+		00EA85D12B34B07C007F5711 /* GetPetsUseCase.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00EA85D02B34B07C007F5711 /* GetPetsUseCase.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		008C283D2B33294800F81755 /* Pet-Finder.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Pet-Finder.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		008C28402B33294800F81755 /* Pet_FinderApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet_FinderApp.swift; sourceTree = "<group>"; };
+		008C28422B33294800F81755 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		008C28442B33294900F81755 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		008C28472B33294900F81755 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		008C28572B33315300F81755 /* DomainWrapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainWrapper.swift; sourceTree = "<group>"; };
+		008C285A2B33319C00F81755 /* APIConfiguration.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIConfiguration.swift; sourceTree = "<group>"; };
+		008C285F2B33366500F81755 /* APIError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIError.swift; sourceTree = "<group>"; };
+		008C28612B33367E00F81755 /* RequestDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestDTO.swift; sourceTree = "<group>"; };
+		008C28632B3336A100F81755 /* ResponseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResponseDTO.swift; sourceTree = "<group>"; };
+		008C28652B3336BA00F81755 /* NetworkManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkManager.swift; sourceTree = "<group>"; };
+		008C28682B3337B800F81755 /* Token.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Token.swift; sourceTree = "<group>"; };
+		008C286B2B3337E300F81755 /* API.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = API.swift; sourceTree = "<group>"; };
+		008C286E2B333ABA00F81755 /* DependencyInjector.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyInjector.swift; sourceTree = "<group>"; };
+		008C28702B333DBC00F81755 /* Inject.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Inject.swift; sourceTree = "<group>"; };
+		008C28722B333DD100F81755 /* Provide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Provide.swift; sourceTree = "<group>"; };
+		008C28742B333DE700F81755 /* Clear.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Clear.swift; sourceTree = "<group>"; };
+		008C28772B333E7500F81755 /* DependencyManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DependencyManager.swift; sourceTree = "<group>"; };
+		008C287B2B33420D00F81755 /* Variables.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Variables.swift; sourceTree = "<group>"; };
+		008C287D2B334CE800F81755 /* RemoteDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteDataSource.swift; sourceTree = "<group>"; };
+		008C287F2B334D0700F81755 /* Repository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Repository.swift; sourceTree = "<group>"; };
+		008C28822B334D4B00F81755 /* UseCaseError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseError.swift; sourceTree = "<group>"; };
+		008C28852B334E0200F81755 /* Color+Colors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Colors.swift"; sourceTree = "<group>"; };
+		008C28872B334E2600F81755 /* Image+Images.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Image+Images.swift"; sourceTree = "<group>"; };
+		008C288A2B33526500F81755 /* View+LoadingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+LoadingState.swift"; sourceTree = "<group>"; };
+		008C288C2B3352A200F81755 /* LoadingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingState.swift; sourceTree = "<group>"; };
+		008C288F2B33530900F81755 /* FailureView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FailureView.swift; sourceTree = "<group>"; };
+		008C28912B33533400F81755 /* LoadingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoadingView.swift; sourceTree = "<group>"; };
+		008C28932B335B0900F81755 /* EmptyAction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmptyAction.swift; sourceTree = "<group>"; };
+		008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDependencyInjection.swift; sourceTree = "<group>"; };
+		008C28E12B33705E00F81755 /* PetCellView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetCellView.swift; sourceTree = "<group>"; };
+		008C28E32B3374F600F81755 /* PetsType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsType.swift; sourceTree = "<group>"; };
+		008C28E52B33755300F81755 /* Pet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Pet.swift; sourceTree = "<group>"; };
+		008C28E72B33772900F81755 /* Gender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gender.swift; sourceTree = "<group>"; };
+		008C28E92B33783C00F81755 /* Size.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Size.swift; sourceTree = "<group>"; };
+		008C28EB2B337BAC00F81755 /* MyAsyncImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAsyncImage.swift; sourceTree = "<group>"; };
+		008C28ED2B3385E800F81755 /* ListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ListView.swift; sourceTree = "<group>"; };
+		008C28F12B33880C00F81755 /* PetsListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsListView.swift; sourceTree = "<group>"; };
+		008C28F32B338B3D00F81755 /* PetsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsView.swift; sourceTree = "<group>"; };
+		008C28F52B338B5900F81755 /* PetsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsViewModel.swift; sourceTree = "<group>"; };
+		008C28F72B338F2D00F81755 /* TabSegmentedControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TabSegmentedControl.swift; sourceTree = "<group>"; };
+		008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+OptionalAnimation.swift"; sourceTree = "<group>"; };
+		008C28FC2B33945D00F81755 /* PitsFilter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PitsFilter.swift; sourceTree = "<group>"; };
+		008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+NavigationTitleBackground.swift"; sourceTree = "<group>"; };
+		008C29032B339F9300F81755 /* PetDetailsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailsView.swift; sourceTree = "<group>"; };
+		008C29052B339FA900F81755 /* PetDetailsViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetDetailsViewModel.swift; sourceTree = "<group>"; };
+		008C29072B33A13400F81755 /* View+PlaceholderImage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View+PlaceholderImage.swift"; sourceTree = "<group>"; };
+		008C29092B34613500F81755 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebView.swift; sourceTree = "<group>"; };
+		008C290B2B34701C00F81755 /* GetAccessTokenRequestDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessTokenRequestDTO.swift; sourceTree = "<group>"; };
+		008C290D2B34713D00F81755 /* GetAccessToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessToken.swift; sourceTree = "<group>"; };
+		008C290F2B34721300F81755 /* PetsMapper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsMapper.swift; sourceTree = "<group>"; };
+		008C29112B3472E500F81755 /* GetAccessTokenResponseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessTokenResponseDTO.swift; sourceTree = "<group>"; };
+		008C29132B34731F00F81755 /* AccessToken.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AccessToken.swift; sourceTree = "<group>"; };
+		008C29152B3473BC00F81755 /* PetsDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsDataSource.swift; sourceTree = "<group>"; };
+		008C29172B3473E500F81755 /* PetAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetAPI.swift; sourceTree = "<group>"; };
+		008C29192B34759500F81755 /* IPetsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPetsRepository.swift; sourceTree = "<group>"; };
+		008C291B2B3475D100F81755 /* PetsRepository.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PetsRepository.swift; sourceTree = "<group>"; };
+		008C291D2B34785C00F81755 /* GetAccessTokenUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetAccessTokenUseCase.swift; sourceTree = "<group>"; };
+		008C291F2B347DD800F81755 /* UseCaseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UseCaseViewModel.swift; sourceTree = "<group>"; };
+		00EA85C82B34A8D8007F5711 /* GetPetsRequestDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetPetsRequestDTO.swift; sourceTree = "<group>"; };
+		00EA85CA2B34AAB1007F5711 /* GetPetsResponseDTO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetPetsResponseDTO.swift; sourceTree = "<group>"; };
+		00EA85CC2B34AEB6007F5711 /* GetPets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetPets.swift; sourceTree = "<group>"; };
+		00EA85CE2B34AF41007F5711 /* GetPetsResult.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetPetsResult.swift; sourceTree = "<group>"; };
+		00EA85D02B34B07C007F5711 /* GetPetsUseCase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GetPetsUseCase.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		008C283A2B33294800F81755 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				008C28502B332E8600F81755 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		008C28342B33294800F81755 = {
+			isa = PBXGroup;
+			children = (
+				008C283F2B33294800F81755 /* Pet-Finder */,
+				008C283E2B33294800F81755 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		008C283E2B33294800F81755 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				008C283D2B33294800F81755 /* Pet-Finder.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		008C283F2B33294800F81755 /* Pet-Finder */ = {
+			isa = PBXGroup;
+			children = (
+				008C28542B332FE900F81755 /* Features */,
+				008C28512B332EFF00F81755 /* Core */,
+				008C28462B33294900F81755 /* Preview Content */,
+			);
+			path = "Pet-Finder";
+			sourceTree = "<group>";
+		};
+		008C28462B33294900F81755 /* Preview Content */ = {
+			isa = PBXGroup;
+			children = (
+				008C28472B33294900F81755 /* Preview Assets.xcassets */,
+			);
+			path = "Preview Content";
+			sourceTree = "<group>";
+		};
+		008C28512B332EFF00F81755 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				008C28812B334D3600F81755 /* Presentation */,
+				008C286D2B333AAF00F81755 /* DependencyInjector */,
+				008C28552B33313A00F81755 /* Data */,
+				008C28532B332FA900F81755 /* Resources */,
+				008C28842B334DD500F81755 /* Extensions */,
+				008C28522B332F1D00F81755 /* BasicFiles */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		008C28522B332F1D00F81755 /* BasicFiles */ = {
+			isa = PBXGroup;
+			children = (
+				008C28402B33294800F81755 /* Pet_FinderApp.swift */,
+				008C28422B33294800F81755 /* ContentView.swift */,
+			);
+			path = BasicFiles;
+			sourceTree = "<group>";
+		};
+		008C28532B332FA900F81755 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				008C28442B33294900F81755 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		008C28542B332FE900F81755 /* Features */ = {
+			isa = PBXGroup;
+			children = (
+				008C28762B333E6500F81755 /* Common */,
+				008C28972B336BD100F81755 /* Pets */,
+			);
+			path = Features;
+			sourceTree = "<group>";
+		};
+		008C28552B33313A00F81755 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				008C28592B33318400F81755 /* Network */,
+				008C28572B33315300F81755 /* DomainWrapper.swift */,
+				008C286B2B3337E300F81755 /* API.swift */,
+				008C287D2B334CE800F81755 /* RemoteDataSource.swift */,
+				008C287F2B334D0700F81755 /* Repository.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		008C28592B33318400F81755 /* Network */ = {
+			isa = PBXGroup;
+			children = (
+				008C285A2B33319C00F81755 /* APIConfiguration.swift */,
+				008C285F2B33366500F81755 /* APIError.swift */,
+				008C28612B33367E00F81755 /* RequestDTO.swift */,
+				008C28632B3336A100F81755 /* ResponseDTO.swift */,
+				008C28652B3336BA00F81755 /* NetworkManager.swift */,
+			);
+			path = Network;
+			sourceTree = "<group>";
+		};
+		008C286D2B333AAF00F81755 /* DependencyInjector */ = {
+			isa = PBXGroup;
+			children = (
+				008C286E2B333ABA00F81755 /* DependencyInjector.swift */,
+				008C28702B333DBC00F81755 /* Inject.swift */,
+				008C28722B333DD100F81755 /* Provide.swift */,
+				008C28742B333DE700F81755 /* Clear.swift */,
+			);
+			path = DependencyInjector;
+			sourceTree = "<group>";
+		};
+		008C28762B333E6500F81755 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				008C28792B333E7A00F81755 /* DI */,
+				008C287A2B3341BD00F81755 /* Data */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		008C28792B333E7A00F81755 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				008C28772B333E7500F81755 /* DependencyManager.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		008C287A2B3341BD00F81755 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				008C28682B3337B800F81755 /* Token.swift */,
+				008C287B2B33420D00F81755 /* Variables.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		008C28812B334D3600F81755 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				008C28F92B338F3300F81755 /* Controls */,
+				008C288E2B3352F200F81755 /* Common */,
+				008C28822B334D4B00F81755 /* UseCaseError.swift */,
+				008C28932B335B0900F81755 /* EmptyAction.swift */,
+				008C291F2B347DD800F81755 /* UseCaseViewModel.swift */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		008C28842B334DD500F81755 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				008C28892B33525300F81755 /* View */,
+				008C28852B334E0200F81755 /* Color+Colors.swift */,
+				008C28872B334E2600F81755 /* Image+Images.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		008C28892B33525300F81755 /* View */ = {
+			isa = PBXGroup;
+			children = (
+				008C288A2B33526500F81755 /* View+LoadingState.swift */,
+				008C28FA2B3390F100F81755 /* View+OptionalAnimation.swift */,
+				008C29002B339EA500F81755 /* View+NavigationTitleBackground.swift */,
+				008C29072B33A13400F81755 /* View+PlaceholderImage.swift */,
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		008C288E2B3352F200F81755 /* Common */ = {
+			isa = PBXGroup;
+			children = (
+				008C288C2B3352A200F81755 /* LoadingState.swift */,
+				008C288F2B33530900F81755 /* FailureView.swift */,
+				008C28912B33533400F81755 /* LoadingView.swift */,
+				008C28EB2B337BAC00F81755 /* MyAsyncImage.swift */,
+				008C28ED2B3385E800F81755 /* ListView.swift */,
+			);
+			path = Common;
+			sourceTree = "<group>";
+		};
+		008C28972B336BD100F81755 /* Pets */ = {
+			isa = PBXGroup;
+			children = (
+				008C28982B336BD100F81755 /* DI */,
+				008C289A2B336BD100F81755 /* Data */,
+				008C28B02B336BD100F81755 /* Domain */,
+				008C28BA2B336BD100F81755 /* Presentation */,
+			);
+			path = Pets;
+			sourceTree = "<group>";
+		};
+		008C28982B336BD100F81755 /* DI */ = {
+			isa = PBXGroup;
+			children = (
+				008C28DD2B336CC700F81755 /* PetDependencyInjection.swift */,
+			);
+			path = DI;
+			sourceTree = "<group>";
+		};
+		008C289A2B336BD100F81755 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				008C28A12B336BD100F81755 /* Models */,
+				008C289B2B336BD100F81755 /* DataSources */,
+				008C289F2B336BD100F81755 /* Repositories */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		008C289B2B336BD100F81755 /* DataSources */ = {
+			isa = PBXGroup;
+			children = (
+				008C289C2B336BD100F81755 /* Remote */,
+			);
+			path = DataSources;
+			sourceTree = "<group>";
+		};
+		008C289C2B336BD100F81755 /* Remote */ = {
+			isa = PBXGroup;
+			children = (
+				008C29152B3473BC00F81755 /* PetsDataSource.swift */,
+				008C29172B3473E500F81755 /* PetAPI.swift */,
+			);
+			path = Remote;
+			sourceTree = "<group>";
+		};
+		008C289F2B336BD100F81755 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				008C291B2B3475D100F81755 /* PetsRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		008C28A12B336BD100F81755 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				008C28A22B336BD100F81755 /* Local */,
+				008C28A92B336BD100F81755 /* Remote */,
+				008C28A72B336BD100F81755 /* Mappers */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		008C28A22B336BD100F81755 /* Local */ = {
+			isa = PBXGroup;
+			children = (
+				008C28E32B3374F600F81755 /* PetsType.swift */,
+				008C28E72B33772900F81755 /* Gender.swift */,
+				008C28E92B33783C00F81755 /* Size.swift */,
+				008C28FC2B33945D00F81755 /* PitsFilter.swift */,
+				008C28E52B33755300F81755 /* Pet.swift */,
+				008C290D2B34713D00F81755 /* GetAccessToken.swift */,
+				008C29132B34731F00F81755 /* AccessToken.swift */,
+				00EA85CC2B34AEB6007F5711 /* GetPets.swift */,
+				00EA85CE2B34AF41007F5711 /* GetPetsResult.swift */,
+			);
+			path = Local;
+			sourceTree = "<group>";
+		};
+		008C28A72B336BD100F81755 /* Mappers */ = {
+			isa = PBXGroup;
+			children = (
+				008C290F2B34721300F81755 /* PetsMapper.swift */,
+			);
+			path = Mappers;
+			sourceTree = "<group>";
+		};
+		008C28A92B336BD100F81755 /* Remote */ = {
+			isa = PBXGroup;
+			children = (
+				008C290B2B34701C00F81755 /* GetAccessTokenRequestDTO.swift */,
+				008C29112B3472E500F81755 /* GetAccessTokenResponseDTO.swift */,
+				00EA85C82B34A8D8007F5711 /* GetPetsRequestDTO.swift */,
+				00EA85CA2B34AAB1007F5711 /* GetPetsResponseDTO.swift */,
+			);
+			path = Remote;
+			sourceTree = "<group>";
+		};
+		008C28B02B336BD100F81755 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				008C28B12B336BD100F81755 /* Repositories */,
+				008C28B32B336BD100F81755 /* UseCases */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		008C28B12B336BD100F81755 /* Repositories */ = {
+			isa = PBXGroup;
+			children = (
+				008C29192B34759500F81755 /* IPetsRepository.swift */,
+			);
+			path = Repositories;
+			sourceTree = "<group>";
+		};
+		008C28B32B336BD100F81755 /* UseCases */ = {
+			isa = PBXGroup;
+			children = (
+				008C291D2B34785C00F81755 /* GetAccessTokenUseCase.swift */,
+				00EA85D02B34B07C007F5711 /* GetPetsUseCase.swift */,
+			);
+			path = UseCases;
+			sourceTree = "<group>";
+		};
+		008C28BA2B336BD100F81755 /* Presentation */ = {
+			isa = PBXGroup;
+			children = (
+				008C29022B339F7500F81755 /* PetDetails */,
+				008C28E02B33703800F81755 /* Pets */,
+			);
+			path = Presentation;
+			sourceTree = "<group>";
+		};
+		008C28E02B33703800F81755 /* Pets */ = {
+			isa = PBXGroup;
+			children = (
+				008C28F32B338B3D00F81755 /* PetsView.swift */,
+				008C28F52B338B5900F81755 /* PetsViewModel.swift */,
+				008C28F12B33880C00F81755 /* PetsListView.swift */,
+				008C28E12B33705E00F81755 /* PetCellView.swift */,
+			);
+			path = Pets;
+			sourceTree = "<group>";
+		};
+		008C28F92B338F3300F81755 /* Controls */ = {
+			isa = PBXGroup;
+			children = (
+				008C28F72B338F2D00F81755 /* TabSegmentedControl.swift */,
+			);
+			path = Controls;
+			sourceTree = "<group>";
+		};
+		008C29022B339F7500F81755 /* PetDetails */ = {
+			isa = PBXGroup;
+			children = (
+				008C29032B339F9300F81755 /* PetDetailsView.swift */,
+				008C29052B339FA900F81755 /* PetDetailsViewModel.swift */,
+				008C29092B34613500F81755 /* WebView.swift */,
+			);
+			path = PetDetails;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		008C283C2B33294800F81755 /* Pet-Finder */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 008C284B2B33294900F81755 /* Build configuration list for PBXNativeTarget "Pet-Finder" */;
+			buildPhases = (
+				008C28392B33294800F81755 /* Sources */,
+				008C283A2B33294800F81755 /* Frameworks */,
+				008C283B2B33294800F81755 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "Pet-Finder";
+			packageProductDependencies = (
+				008C284F2B332E8600F81755 /* Alamofire */,
+			);
+			productName = "Pet-Finder";
+			productReference = 008C283D2B33294800F81755 /* Pet-Finder.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		008C28352B33294800F81755 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1430;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					008C283C2B33294800F81755 = {
+						CreatedOnToolsVersion = 14.3;
+					};
+				};
+			};
+			buildConfigurationList = 008C28382B33294800F81755 /* Build configuration list for PBXProject "Pet-Finder" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 008C28342B33294800F81755;
+			packageReferences = (
+				008C284E2B332E8600F81755 /* XCRemoteSwiftPackageReference "Alamofire" */,
+			);
+			productRefGroup = 008C283E2B33294800F81755 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				008C283C2B33294800F81755 /* Pet-Finder */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		008C283B2B33294800F81755 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				008C28482B33294900F81755 /* Preview Assets.xcassets in Resources */,
+				008C28452B33294900F81755 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		008C28392B33294800F81755 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				008C28EA2B33783C00F81755 /* Size.swift in Sources */,
+				008C290E2B34713D00F81755 /* GetAccessToken.swift in Sources */,
+				008C28692B3337B800F81755 /* Token.swift in Sources */,
+				008C28432B33294800F81755 /* ContentView.swift in Sources */,
+				008C28412B33294800F81755 /* Pet_FinderApp.swift in Sources */,
+				00EA85CF2B34AF41007F5711 /* GetPetsResult.swift in Sources */,
+				00EA85CB2B34AAB1007F5711 /* GetPetsResponseDTO.swift in Sources */,
+				008C28F42B338B3D00F81755 /* PetsView.swift in Sources */,
+				008C28DE2B336CC700F81755 /* PetDependencyInjection.swift in Sources */,
+				008C290A2B34613500F81755 /* WebView.swift in Sources */,
+				008C287C2B33420D00F81755 /* Variables.swift in Sources */,
+				00EA85C92B34A8D8007F5711 /* GetPetsRequestDTO.swift in Sources */,
+				008C286F2B333ABA00F81755 /* DependencyInjector.swift in Sources */,
+				008C29182B3473E500F81755 /* PetAPI.swift in Sources */,
+				008C28F82B338F2D00F81755 /* TabSegmentedControl.swift in Sources */,
+				008C288D2B3352A200F81755 /* LoadingState.swift in Sources */,
+				008C29102B34721300F81755 /* PetsMapper.swift in Sources */,
+				00EA85D12B34B07C007F5711 /* GetPetsUseCase.swift in Sources */,
+				008C29082B33A13400F81755 /* View+PlaceholderImage.swift in Sources */,
+				008C291A2B34759500F81755 /* IPetsRepository.swift in Sources */,
+				008C28882B334E2600F81755 /* Image+Images.swift in Sources */,
+				008C28902B33530900F81755 /* FailureView.swift in Sources */,
+				008C28582B33315300F81755 /* DomainWrapper.swift in Sources */,
+				008C29042B339F9300F81755 /* PetDetailsView.swift in Sources */,
+				008C28F62B338B5900F81755 /* PetsViewModel.swift in Sources */,
+				008C286C2B3337E300F81755 /* API.swift in Sources */,
+				008C29062B339FA900F81755 /* PetDetailsViewModel.swift in Sources */,
+				008C28602B33366500F81755 /* APIError.swift in Sources */,
+				008C288B2B33526500F81755 /* View+LoadingState.swift in Sources */,
+				008C28EC2B337BAC00F81755 /* MyAsyncImage.swift in Sources */,
+				008C290C2B34701C00F81755 /* GetAccessTokenRequestDTO.swift in Sources */,
+				008C291C2B3475D100F81755 /* PetsRepository.swift in Sources */,
+				008C28782B333E7500F81755 /* DependencyManager.swift in Sources */,
+				008C28662B3336BA00F81755 /* NetworkManager.swift in Sources */,
+				008C29202B347DD800F81755 /* UseCaseViewModel.swift in Sources */,
+				008C28E62B33755300F81755 /* Pet.swift in Sources */,
+				008C29122B3472E500F81755 /* GetAccessTokenResponseDTO.swift in Sources */,
+				008C287E2B334CE800F81755 /* RemoteDataSource.swift in Sources */,
+				008C28FD2B33945D00F81755 /* PitsFilter.swift in Sources */,
+				008C29012B339EA500F81755 /* View+NavigationTitleBackground.swift in Sources */,
+				008C28E22B33705E00F81755 /* PetCellView.swift in Sources */,
+				008C28EE2B3385E800F81755 /* ListView.swift in Sources */,
+				008C28832B334D4B00F81755 /* UseCaseError.swift in Sources */,
+				008C28712B333DBC00F81755 /* Inject.swift in Sources */,
+				008C28862B334E0200F81755 /* Color+Colors.swift in Sources */,
+				008C28922B33533400F81755 /* LoadingView.swift in Sources */,
+				008C285B2B33319C00F81755 /* APIConfiguration.swift in Sources */,
+				008C29162B3473BC00F81755 /* PetsDataSource.swift in Sources */,
+				008C29142B34731F00F81755 /* AccessToken.swift in Sources */,
+				008C28642B3336A100F81755 /* ResponseDTO.swift in Sources */,
+				008C28F22B33880C00F81755 /* PetsListView.swift in Sources */,
+				00EA85CD2B34AEB6007F5711 /* GetPets.swift in Sources */,
+				008C28942B335B0900F81755 /* EmptyAction.swift in Sources */,
+				008C28FB2B3390F100F81755 /* View+OptionalAnimation.swift in Sources */,
+				008C28752B333DE700F81755 /* Clear.swift in Sources */,
+				008C28732B333DD100F81755 /* Provide.swift in Sources */,
+				008C28622B33367E00F81755 /* RequestDTO.swift in Sources */,
+				008C28802B334D0700F81755 /* Repository.swift in Sources */,
+				008C291E2B34785C00F81755 /* GetAccessTokenUseCase.swift in Sources */,
+				008C28E42B3374F600F81755 /* PetsType.swift in Sources */,
+				008C28E82B33772900F81755 /* Gender.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		008C28492B33294900F81755 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		008C284A2B33294900F81755 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		008C284C2B33294900F81755 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Pet-Finder/Preview Content\"";
+				DEVELOPMENT_TEAM = 3WTWZJ48J6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sultan.Pet-Finder";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		008C284D2B33294900F81755 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_ASSET_PATHS = "\"Pet-Finder/Preview Content\"";
+				DEVELOPMENT_TEAM = 3WTWZJ48J6;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.4;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "sultan.Pet-Finder";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		008C28382B33294800F81755 /* Build configuration list for PBXProject "Pet-Finder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				008C28492B33294900F81755 /* Debug */,
+				008C284A2B33294900F81755 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		008C284B2B33294900F81755 /* Build configuration list for PBXNativeTarget "Pet-Finder" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				008C284C2B33294900F81755 /* Debug */,
+				008C284D2B33294900F81755 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		008C284E2B332E8600F81755 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		008C284F2B332E8600F81755 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 008C284E2B332E8600F81755 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 008C28352B33294800F81755 /* Project object */;
+}
