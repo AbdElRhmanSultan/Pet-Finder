@@ -1,6 +1,8 @@
 # Pet-Finder
 
-A SwiftUI iOS client for the Petfinder API. Browse adoptable pets by type, page through the listings, and open any animal's adoption page without leaving the app.
+A SwiftUI iOS client for the Petfinder API: browse adoptable pets by type, page through the listings, and open any animal's adoption page without leaving the app.
+
+**Petfinder decommissioned this API on 2 December 2025 and its host no longer resolves, so the app cannot be run against live data today. It is kept here as a working example of the architecture rather than a runnable product.**
 
 ## What it does
 
@@ -32,12 +34,13 @@ A SwiftUI iOS client for the Petfinder API. Browse adoptable pets by type, page 
 
 ## Running it
 
-The app needs a free Petfinder developer key. Register at petfinder.com/developers, which gives you a client ID and a client secret.
+The app builds and launches, but every request fails at DNS: api.petfinder.com stopped resolving when the API was retired on 2 December 2025, and there is no developer portal left to register a key in. That is the API's doing, not the code's.
 
-Keep those out of source control. Create a local file that is listed in `.gitignore` holding the two values, and read them from there at build time. The app expects `clientIdKey` and `clientSecretKey`; where they come from is a local setup detail, not something that belongs in the repository.
+Pointing it at live data would mean replacing the data source. RescueGroups.org publishes an adoptable-pet API with free public keys, and `PetsDataSource` is the only file that would need rewriting; the presentation and domain layers would not change.
 
 ## What I would do next
 
-- Unit tests. The two that would pay off first are the DTO to domain mappers and the pagination logic in `PetsViewModel`, both of which are pure logic and easy to test.
-- Move the credentials out of the source file into a git-ignored configuration, and refresh the key that has been public in this repo.
+- Unit tests for the DTO to domain mappers and the pagination logic in `PetsViewModel`. Both are pure logic and testable with no network at all, which matters more than usual now that the upstream service is gone.
+- Move the credentials out of `Variables.swift` into a git-ignored configuration, and delete the dead Petfinder values from the repo. They open nothing now; the point is not shipping the pattern in the first place.
 - Delete `Core/BasicFiles/ContentView.swift`, which is still the Xcode template file and is not used.
+- If it were ever pointed at a live API, the swap above is the whole job. Nothing in the presentation or domain layers would need to change, which is the argument for the layering in the first place.
