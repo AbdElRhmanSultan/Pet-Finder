@@ -36,13 +36,6 @@ The app needs a free Petfinder developer key. Register at petfinder.com/develope
 
 Keep those out of source control. Create a local file that is listed in `.gitignore` holding the two values, and read them from there at build time. The app expects `clientIdKey` and `clientSecretKey`; where they come from is a local setup detail, not something that belongs in the repository.
 
-## Screenshots
-
-Replace these with real captures from the simulator.
-
-| List | Filter | Details |
-| --- | --- | --- |
-
 ## What I would do next
 
 - Unit tests. The two that would pay off first are the DTO to domain mappers and the pagination logic in `PetsViewModel`, both of which are pure logic and easy to test.
