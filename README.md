@@ -42,7 +42,6 @@ Replace these with real captures from the simulator.
 
 | List | Filter | Details |
 | --- | --- | --- |
-| ![list](screenshots/list.png) | ![filter](screenshots/filter.png) | ![details](screenshots/details.png) |
 
 ## What I would do next
 
